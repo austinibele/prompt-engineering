@@ -1,0 +1,204 @@
+ACME CORPORATION — CUSTOMER SUPPORT POLICY MANUAL
+Version 4.2 | Effective Date: January 1, 2025
+
+========================================================================
+SECTION 1: GENERAL PRINCIPLES
+========================================================================
+
+1.1 Mission Statement
+Acme Corporation is committed to providing exceptional customer support
+that resolves issues efficiently, treats every customer with respect,
+and upholds the company's values of transparency and fairness.
+
+1.2 Scope of Support
+Customer support covers all products sold directly by Acme Corporation
+through our website (acme-shop.example.com), retail partners, and
+authorized resellers.  Support does not extend to products purchased
+from unauthorized third-party sellers.
+
+1.3 Support Channels
+- Email: support@acme-shop.example.com (response within 24 hours)
+- Live Chat: available Monday–Friday, 8 AM – 8 PM Eastern
+- Phone: 1-800-ACME-HELP (available 24/7 for Gold and Platinum tiers)
+- Self-Service: help.acme-shop.example.com
+
+1.4 Customer Tier Definitions
+- Standard: default tier for all customers
+- Gold: customers with 10+ lifetime orders or $500+ lifetime spend
+- Platinum: customers with 50+ lifetime orders or $5,000+ lifetime spend
+- Enterprise: B2B accounts managed by the enterprise support team
+
+========================================================================
+SECTION 2: RETURN AND REFUND POLICY
+========================================================================
+
+2.1 Return Window
+All products may be returned within 30 calendar days of the delivery
+date.  The product must be in its original packaging, unused, and
+accompanied by proof of purchase (order confirmation email or receipt).
+
+2.2 Exceptions to the 30-Day Window
+- Electronics: 15-day return window due to rapid depreciation.
+- Perishable goods: non-returnable once delivered.
+- Custom/personalized items: non-returnable unless defective.
+- Software licenses: non-refundable once activated.
+
+2.3 Refund Processing
+Refunds are processed within 5–7 business days after the returned item
+is received and inspected at our warehouse.  Refunds are issued to the
+original payment method.
+
+2.4 Duplicate Charges
+If a customer reports a duplicate charge, the agent must:
+  a) Verify the charge in the billing system.
+  b) Confirm the duplicate with the payment processor.
+  c) Issue a refund for the duplicate amount within 24 hours.
+  d) Send a confirmation email to the customer.
+  e) Escalate to the finance team if the duplicate exceeds $500.
+
+2.5 Partial Refunds
+Partial refunds may be issued when:
+- Only part of an order is returned.
+- An item is returned in used condition (restocking fee of 15% applies).
+- A promotional discount was applied and the return brings the order
+  below the promotion threshold.
+
+========================================================================
+SECTION 3: SHIPPING POLICY
+========================================================================
+
+3.1 Domestic Shipping (United States)
+- Standard: 5–7 business days, free on orders over $35.
+- Expedited: 2–3 business days, $9.99 flat rate.
+- Overnight: next business day, $19.99 flat rate.
+- Gold/Platinum: free expedited shipping on all orders.
+
+3.2 International Shipping
+- Available to Canada, UK, EU, Australia, and Japan.
+- Standard international: 10–15 business days.
+- Express international: 5–7 business days.
+- Customs duties and import taxes are the customer's responsibility.
+
+3.3 Lost or Damaged Shipments
+- If a package is marked "delivered" but the customer did not receive
+  it, initiate a carrier investigation.  Allow 5 business days for
+  resolution.
+- If a package arrives damaged, request photos of the damage and
+  offer either a replacement or a full refund.
+- For shipments lost in transit (no tracking update for 10+ days),
+  issue a replacement immediately.
+
+========================================================================
+SECTION 4: PRODUCT WARRANTY
+========================================================================
+
+4.1 Standard Warranty
+All Acme-branded products carry a 1-year limited warranty covering
+manufacturing defects.  The warranty does not cover damage from misuse,
+accidents, or unauthorized modifications.
+
+4.2 Extended Warranty
+Customers may purchase an extended warranty (2 or 3 years) at the time
+of purchase or within 30 days of delivery.  Extended warranties cover
+the same defects as the standard warranty plus accidental damage from
+handling (ADH).
+
+4.3 Warranty Claims Process
+  a) Customer contacts support with proof of purchase and description
+     of the defect.
+  b) Agent verifies warranty eligibility in the system.
+  c) If eligible, agent arranges a prepaid return label.
+  d) Upon receipt, the product is inspected.
+  e) If the defect is confirmed, a replacement is shipped or a refund
+     is issued at the customer's preference.
+  f) Turnaround time: 7–10 business days from receipt.
+
+========================================================================
+SECTION 5: ESCALATION PROCEDURES
+========================================================================
+
+5.1 Tier 1 (Frontline Agents)
+Handle routine inquiries: order status, tracking, simple returns,
+password resets, FAQ-type questions.
+
+5.2 Tier 2 (Senior Agents)
+Handle complex issues: disputed charges, multi-item returns, warranty
+claims, shipping investigations, account security issues.
+
+5.3 Tier 3 (Team Leads / Managers)
+Handle escalations from Tier 2: legal complaints, social media
+incidents, high-value refunds (> $500), repeated unresolved issues,
+VIP / Platinum customer complaints.
+
+5.4 Escalation Triggers
+Automatically escalate when:
+- Customer has contacted support 3+ times about the same issue.
+- Refund amount exceeds $500.
+- Customer explicitly requests a manager.
+- Issue involves potential data breach or account compromise.
+- Issue involves a regulatory complaint (FTC, BBB, etc.).
+
+========================================================================
+SECTION 6: COMMUNICATION GUIDELINES
+========================================================================
+
+6.1 Tone and Language
+- Professional but warm.  Avoid overly formal or robotic language.
+- Use the customer's name when possible.
+- Acknowledge the customer's frustration before jumping to solutions.
+- Never blame the customer or use accusatory language.
+- Avoid jargon; explain technical concepts in plain language.
+
+6.2 Response Templates
+Agents may use approved response templates but must personalize them.
+A template used verbatim without customization is a quality violation.
+
+6.3 Sensitive Topics
+- Billing disputes: always verify before denying.  Assume good faith.
+- Account security: never share account details without identity
+  verification (email + last 4 digits of payment method).
+- Legal threats: do not engage; escalate to Tier 3 immediately.
+
+========================================================================
+SECTION 7: METRICS AND PERFORMANCE
+========================================================================
+
+7.1 Target Metrics
+- First response time: < 1 hour (email), < 30 seconds (chat/phone)
+- Resolution time: < 24 hours for Tier 1, < 48 hours for Tier 2
+- Customer satisfaction (CSAT): > 4.5 / 5.0
+- First-contact resolution rate: > 75%
+
+7.2 Quality Assurance
+5% of all interactions are randomly audited for:
+- Policy adherence
+- Tone and professionalism
+- Accuracy of information provided
+- Proper use of tools and systems
+
+========================================================================
+SECTION 8: DATA PRIVACY AND COMPLIANCE
+========================================================================
+
+8.1 Customer Data Handling
+- Never share customer data with unauthorized parties.
+- Do not store customer payment details outside approved systems.
+- All customer interactions are logged for quality and training purposes.
+- Customers may request data deletion per applicable privacy laws.
+
+8.2 PCI Compliance
+- Never ask a customer to read their full credit card number.
+- Mask all but the last 4 digits in any written communication.
+- Payment processing is handled exclusively through the approved
+  payment gateway.
+
+8.3 Regulatory Compliance
+- GDPR (EU customers): honor data access and deletion requests within
+  30 days.
+- CCPA (California customers): honor opt-out and deletion requests.
+- CAN-SPAM: all marketing communications must include an unsubscribe
+  link.
+
+========================================================================
+END OF POLICY MANUAL
+========================================================================
